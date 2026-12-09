@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="울트라마린 제13군단 신병 모집. 규율과 명예, 그리고 흔들림 없는 충성." />
+    <meta name="theme-color" content="#08111f" />
+    <title>ULTRAMARINES CALL — XIII Legion</title>
+    <script>document.documentElement.style.setProperty('--scale', Math.min(innerWidth / 2560, innerHeight / 1440));</script>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style/reset.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <script src="./js/vendor/jquery-4.0.0.min.js" defer></script>
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="poster" id="poster" aria-label="울트라마린 제13군단 신병 모집">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="oath-atmosphere" aria-hidden="true"></div>
+      <div class="metal-grain" aria-hidden="true"></div>
+      <div class="sky-light" aria-hidden="true"></div>
+      <div class="hero-halo" aria-hidden="true"><span>XIII</span></div>
+
+      <header class="masthead">
+        <div class="identity">
+          <img src="./assets/emblem.webp" width="84" height="84" alt="" />
+          <div><span class="eyebrow">IMPERIUM OF MAN</span><strong>ADEPTUS ASTARTES</strong><span class="micro">OFFICIO RECRUITMENT · MACRAGGE</span></div>
+        </div>
+        <div class="authorization"><span class="authorization-rule"></span><span>AUTHORIZED IMPERIAL NOTICE</span><strong>XIII <i>/</i> ULTRAMARINES</strong></div>
+      </header>
+
+      <section class="recruitment" aria-labelledby="main-title">
+        <p class="section-label"><span></span> XIII LEGION · RECRUITMENT</p>
+        <h1 id="main-title"><span class="title-chapter">ULTRAMARINES</span><span class="title-call">CALL.</span></h1>
+        <p class="motto">명예로 싸워라.</p>
+        <p class="motto-english" lang="en">Serve with discipline. Fight with honor.</p>
+        <div class="gold-divider" aria-hidden="true"><span></span><i>✦</i></div>
+        <div class="ceremony">
+          <p class="eyebrow">INDUCTION CEREMONY</p>
+          <h2>제13군단 신병 모병</h2>
+          <dl class="event-details">
+            <div><dt>일시 <span>DATE / TIME</span></dt><dd>40826.12.24 <b>/</b> 06:00</dd></div>
+            <div><dt>장소 <span>LOCATION</span></dt><dd>마크라그 요새 중앙 홀</dd></div>
+          </dl>
+          <p class="eligibility">모집 대상 <span>제국의 충성을 다할 수 있는 시민</span></p>
+        </div>
+        <div class="oath-action">
+          <button class="primary-button" id="oath-button" type="button" aria-label="충성 서약. 버튼을 꾹 눌러 충성을 맹세하라."><span id="oath-button-label">충성 서약</span><span class="button-english" id="oath-button-english">HOLD TO TAKE THE OATH</span><i aria-hidden="true">✦</i></button>
+          <p class="action-note" id="oath-note">오직 충성하는 자만이<br /><strong>울트라마린의 이름을 잇는다.</strong></p>
+          <p class="sr-only" id="oath-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="champion" aria-label="울트라마린 전사">
+        <div class="marine-visual" id="marine-visual">
+          <img class="marine" src="./assets/marine.webp" width="1536" height="1024" alt="푸른 갑옷과 금색 장식을 착용한 울트라마린 병사" fetchpriority="high" />
+          <svg class="eye-glow" viewBox="0 0 1536 1024" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="lens-red">
+                <stop offset="0" stop-color="#fff1d9" />
+                <stop offset=".3" stop-color="#ffb8a0" />
+                <stop offset=".7" stop-color="#ff3527" />
+                <stop offset="1" stop-color="#d80909" />
+              </radialGradient>
+              <radialGradient id="flare-red">
+                <stop offset="0" stop-color="#fff9ed" />
+                <stop offset=".18" stop-color="#ffe2d1" />
+                <stop offset=".45" stop-color="#ff4938" />
+                <stop offset="1" stop-color="#ff1616" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <path class="eye" d="M 689 191 C 701 201 720 210 746 217 C 723 218 702 211 693 202 Z" />
+            <path class="eye" d="M 851 191 C 838 201 820 210 794 217 C 817 218 838 211 847 202 Z" />
+            <g transform="translate(718 207)"><path class="eye-flare" d="M -52 0 L -5 -4 L 0 -50 L 5 -4 L 52 0 L 5 4 L 0 50 L -5 4 Z" /></g>
+          </svg>
+        </div>
+        <div class="armour-controls" aria-label="장비 스캔">
+          <button class="scan-target target-helmet" type="button" data-kit="helmet" aria-label="전술 바이저 스캔"></button>
+          <button class="scan-target target-chest" type="button" data-kit="chest" aria-label="파워 아머 스캔"></button>
+          <button class="scan-target target-shoulder" type="button" data-kit="shoulder" aria-label="군단 표식 스캔"></button>
+        </div>
+        <div class="armour-scan" id="armour-scan" data-kit="helmet" aria-hidden="true"><span class="scan-beam"></span><span class="scan-crosshair">⌖</span></div>
+        <aside class="scan-readout" id="scan-readout" aria-label="장비 판독 결과" hidden>
+          <p class="eyebrow">ARMOUR DIAGNOSTICS / XIII</p><h2 id="scan-title">전술 바이저</h2><p id="scan-description"></p><div class="scan-meter"><span></span></div><span class="scan-confirm">전투 준비 완료 · SYSTEM VERIFIED</span>
+        </aside>
+        <div class="hero-caption"><span class="caption-line" aria-hidden="true"></span><div><span class="eyebrow">DEFENDERS OF ULTRAMAR</span><p>WE MARCH FOR MACRAGGE.</p></div></div>
+      </section>
+
+      <div class="scanlines" aria-hidden="true"></div>
+      <img class="ornate-frame" src="./assets/frame.webp" alt="" width="1672" height="941" />
+
+      <footer class="dispatch-footer">
+        <div class="vox"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="vox-label">VOX / XIII</span><span class="transmission" id="transmission" aria-hidden="true">RECRUITMENT PROTOCOL ONLINE</span><span class="cursor" aria-hidden="true"></span><span class="sr-only">제13군단 통신 채널이 연결되었습니다.</span></div>
+        <div class="footer-imprint"><span>IMPERIAL HIGH COMMAND · APPROVED</span><span>ONLY THE LOYAL SHALL ASCEND. <b>013 / M41</b></span></div>
+      </footer>
+
+    </main>
+  </body>
+</html>
